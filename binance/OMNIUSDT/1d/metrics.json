@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -2.71,
+    "yearly_returns": {
+      "1767139200": -2.71
+    },
+    "monthly_returns": {
+      "1743379200": -18.67,
+      "1745971200": -8.15,
+      "1748649600": -11.69,
+      "1751241600": -24.66,
+      "1753920000": 200.0,
+      "1756598400": -33.74,
+      "1759190400": -1.52
+    },
+    "quarterly_returns": {
+      "1743379200": -18.67,
+      "1751241600": -38.89,
+      "1759190400": 95.76
+    },
+    "annual_return_pct": -5.64
+  },
+  "risks": {
+    "annual_return_pct": -5.64,
+    "max_drawdown_pct": -60.17,
+    "max_drawdown_start": 1742774400,
+    "max_drawdown_end": 1751932800,
+    "daily_volatility_pct": 10.93,
+    "annual_volatility_pct": 209.55,
+    "sharpe_ratio": 0.743,
+    "sortino_ratio": 2.57,
+    "calmar_ratio": -0.094,
+    "beta": 1,
+    "alpha": -1.633,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.076,
+    "omega_ratio": 27.326
+  },
+  "info": {
+    "symbol": "OMNIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

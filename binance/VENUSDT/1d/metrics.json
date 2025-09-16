@@ -1,0 +1,43 @@
+{
+  "returns": {
+    "total_return_pct": -100.0,
+    "yearly_returns": {
+      "1546214400": -100.0
+    },
+    "monthly_returns": {
+      "1530316800": -6.59,
+      "1532995200": -28.46,
+      "1540944000": -99.99
+    },
+    "quarterly_returns": {
+      "1530316800": -6.59,
+      "1538265600": -28.46,
+      "1546214400": -99.99
+    },
+    "annual_return_pct": -100.0
+  },
+  "risks": {
+    "annual_return_pct": -100.0,
+    "max_drawdown_pct": -100.0,
+    "max_drawdown_start": 1529798400,
+    "max_drawdown_end": 1539993600,
+    "daily_volatility_pct": 18.47,
+    "annual_volatility_pct": 185.86,
+    "sharpe_ratio": -2.301,
+    "sortino_ratio": -1.88,
+    "calmar_ratio": -1.0,
+    "beta": 1,
+    "alpha": 3.258,
+    "information_ratio": 0.0,
+    "treynor_ratio": -1.02,
+    "omega_ratio": 3.791
+  },
+  "info": {
+    "symbol": "VENUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1529712000,
+      "end": 1539993600
+    }
+  }
+}

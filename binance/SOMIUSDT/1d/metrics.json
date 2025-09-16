@@ -1,0 +1,39 @@
+{
+  "returns": {
+    "total_return_pct": 133.62,
+    "yearly_returns": {
+      "1767139200": 133.62
+    },
+    "monthly_returns": {
+      "1759190400": 133.62
+    },
+    "quarterly_returns": {
+      "1759190400": 133.62
+    },
+    "annual_return_pct": 1.6909788706702623e+21
+  },
+  "risks": {
+    "annual_return_pct": 1.6909788706702623e+21,
+    "max_drawdown_pct": -30.58,
+    "max_drawdown_start": 1757289600,
+    "max_drawdown_end": 1757462400,
+    "daily_volatility_pct": 37.99,
+    "annual_volatility_pct": 776.13,
+    "sharpe_ratio": 9.523,
+    "sortino_ratio": 57.224,
+    "calmar_ratio": 5.529768255529807e+19,
+    "beta": -0.571,
+    "alpha": 1.690978870670262e+19,
+    "information_ratio": -0.0,
+    "treynor_ratio": -2.959213023672959e+19,
+    "omega_ratio": 61.007
+  },
+  "info": {
+    "symbol": "SOMIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1756857600,
+      "end": 1757462400
+    }
+  }
+}

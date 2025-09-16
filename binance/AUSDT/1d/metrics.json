@@ -1,0 +1,44 @@
+{
+  "returns": {
+    "total_return_pct": -38.75,
+    "yearly_returns": {
+      "1767139200": -38.75
+    },
+    "monthly_returns": {
+      "1748649600": -19.27,
+      "1751241600": -16.56,
+      "1753920000": 4.54,
+      "1756598400": -7.43,
+      "1759190400": -6.04
+    },
+    "quarterly_returns": {
+      "1751241600": -32.64,
+      "1759190400": -9.07
+    },
+    "annual_return_pct": -82.12
+  },
+  "risks": {
+    "annual_return_pct": -82.12,
+    "max_drawdown_pct": -40.32,
+    "max_drawdown_start": 1748476800,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 3.46,
+    "annual_volatility_pct": 66.52,
+    "sharpe_ratio": -2.301,
+    "sortino_ratio": -2.934,
+    "calmar_ratio": -2.037,
+    "beta": 3.462,
+    "alpha": 4.456,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.243,
+    "omega_ratio": 14.511
+  },
+  "info": {
+    "symbol": "AUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1748476800,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 6.77,
+    "yearly_returns": {
+      "1767139200": 6.77
+    },
+    "monthly_returns": {
+      "1743379200": -13.42,
+      "1745971200": 0.14,
+      "1748649600": -13.47,
+      "1751241600": -8.92,
+      "1753920000": 6.02,
+      "1756598400": 63.17,
+      "1759190400": -9.67
+    },
+    "quarterly_returns": {
+      "1743379200": -13.42,
+      "1751241600": -21.08,
+      "1759190400": 56.27
+    },
+    "annual_return_pct": 14.84
+  },
+  "risks": {
+    "annual_return_pct": 14.84,
+    "max_drawdown_pct": -56.66,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 9.95,
+    "annual_volatility_pct": 190.74,
+    "sharpe_ratio": 0.844,
+    "sortino_ratio": 2.166,
+    "calmar_ratio": 0.262,
+    "beta": 7.029,
+    "alpha": -11.183,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.018,
+    "omega_ratio": 29.3
+  },
+  "info": {
+    "symbol": "MEMEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

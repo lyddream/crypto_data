@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 10.26,
+    "yearly_returns": {
+      "1767139200": 10.26
+    },
+    "monthly_returns": {
+      "1743379200": -13.14,
+      "1745971200": 29.29,
+      "1748649600": -12.45,
+      "1751241600": -3.85,
+      "1753920000": 12.94,
+      "1756598400": 4.74,
+      "1759190400": -1.41
+    },
+    "quarterly_returns": {
+      "1743379200": -13.14,
+      "1751241600": 8.84,
+      "1759190400": 16.63
+    },
+    "annual_return_pct": 22.9
+  },
+  "risks": {
+    "annual_return_pct": 22.9,
+    "max_drawdown_pct": -36.97,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1743984000,
+    "daily_volatility_pct": 5.43,
+    "annual_volatility_pct": 104.16,
+    "sharpe_ratio": 0.658,
+    "sortino_ratio": 1.223,
+    "calmar_ratio": 0.619,
+    "beta": 1,
+    "alpha": -0.476,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.209,
+    "omega_ratio": 19.528
+  },
+  "info": {
+    "symbol": "GASUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

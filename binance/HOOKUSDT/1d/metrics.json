@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -25.72,
+    "yearly_returns": {
+      "1767139200": -25.72
+    },
+    "monthly_returns": {
+      "1743379200": -10.28,
+      "1745971200": 6.23,
+      "1748649600": -17.66,
+      "1751241600": -16.61,
+      "1753920000": 12.75,
+      "1756598400": 9.91,
+      "1759190400": -8.42
+    },
+    "quarterly_returns": {
+      "1743379200": -10.28,
+      "1751241600": -27.06,
+      "1759190400": 13.49
+    },
+    "annual_return_pct": -46.63
+  },
+  "risks": {
+    "annual_return_pct": -46.63,
+    "max_drawdown_pct": -53.98,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 6.01,
+    "annual_volatility_pct": 115.27,
+    "sharpe_ratio": 0.009,
+    "sortino_ratio": 0.014,
+    "calmar_ratio": -0.864,
+    "beta": 1,
+    "alpha": -0.497,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.486,
+    "omega_ratio": 20.382
+  },
+  "info": {
+    "symbol": "HOOKUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

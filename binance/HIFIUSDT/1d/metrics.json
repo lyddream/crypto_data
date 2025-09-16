@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -82.96,
+    "yearly_returns": {
+      "1767139200": -82.96
+    },
+    "monthly_returns": {
+      "1743379200": -29.04,
+      "1745971200": -8.34,
+      "1748649600": -61.48,
+      "1751241600": 52.3,
+      "1753920000": -36.9,
+      "1756598400": 15.85,
+      "1759190400": -38.92
+    },
+    "quarterly_returns": {
+      "1743379200": -29.04,
+      "1751241600": -46.23,
+      "1759190400": -55.35
+    },
+    "annual_return_pct": -97.62
+  },
+  "risks": {
+    "annual_return_pct": -97.62,
+    "max_drawdown_pct": -83.71,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1757376000,
+    "daily_volatility_pct": 8.98,
+    "annual_volatility_pct": 172.12,
+    "sharpe_ratio": -1.317,
+    "sortino_ratio": -1.863,
+    "calmar_ratio": -1.166,
+    "beta": 6.89,
+    "alpha": 14.624,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.145,
+    "omega_ratio": 18.148
+  },
+  "info": {
+    "symbol": "HIFIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

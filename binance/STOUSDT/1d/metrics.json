@@ -1,0 +1,44 @@
+{
+  "returns": {
+    "total_return_pct": -57.6,
+    "yearly_returns": {
+      "1767139200": -57.6
+    },
+    "monthly_returns": {
+      "1748649600": -52.81,
+      "1751241600": -19.78,
+      "1753920000": 21.29,
+      "1756598400": -4.89,
+      "1759190400": -2.92
+    },
+    "quarterly_returns": {
+      "1751241600": -62.14,
+      "1759190400": 11.99
+    },
+    "annual_return_pct": -91.03
+  },
+  "risks": {
+    "annual_return_pct": -91.03,
+    "max_drawdown_pct": -68.11,
+    "max_drawdown_start": 1746230400,
+    "max_drawdown_end": 1751673600,
+    "daily_volatility_pct": 6.15,
+    "annual_volatility_pct": 117.95,
+    "sharpe_ratio": -1.484,
+    "sortino_ratio": -2.273,
+    "calmar_ratio": -1.336,
+    "beta": 6.323,
+    "alpha": 10.142,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.147,
+    "omega_ratio": 19.392
+  },
+  "info": {
+    "symbol": "STOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1746230400,
+      "end": 1757462400
+    }
+  }
+}

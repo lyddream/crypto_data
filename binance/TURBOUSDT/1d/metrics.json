@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 79.46,
+    "yearly_returns": {
+      "1767139200": 79.46
+    },
+    "monthly_returns": {
+      "1743379200": -13.58,
+      "1745971200": 134.04,
+      "1748649600": -11.68,
+      "1751241600": -6.89,
+      "1753920000": 24.25,
+      "1756598400": -16.93,
+      "1759190400": 4.54
+    },
+    "quarterly_returns": {
+      "1743379200": -13.58,
+      "1751241600": 92.45,
+      "1759190400": 7.9
+    },
+    "annual_return_pct": 243.71
+  },
+  "risks": {
+    "annual_return_pct": 243.71,
+    "max_drawdown_pct": -48.74,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 8.42,
+    "annual_volatility_pct": 161.37,
+    "sharpe_ratio": 1.482,
+    "sortino_ratio": 3.369,
+    "calmar_ratio": 5.0,
+    "beta": 3.792,
+    "alpha": -6.651,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.637,
+    "omega_ratio": 25.229
+  },
+  "info": {
+    "symbol": "TURBOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

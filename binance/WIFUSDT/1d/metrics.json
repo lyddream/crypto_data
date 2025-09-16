@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 72.39,
+    "yearly_returns": {
+      "1767139200": 72.39
+    },
+    "monthly_returns": {
+      "1743379200": -14.0,
+      "1745971200": 38.3,
+      "1748649600": 47.1,
+      "1751241600": -1.92,
+      "1753920000": 11.15,
+      "1756598400": -16.55,
+      "1759190400": 8.3
+    },
+    "quarterly_returns": {
+      "1743379200": -14.0,
+      "1751241600": 99.54,
+      "1759190400": 0.46
+    },
+    "annual_return_pct": 215.74
+  },
+  "risks": {
+    "annual_return_pct": 215.74,
+    "max_drawdown_pct": -42.83,
+    "max_drawdown_start": 1742860800,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 7.37,
+    "annual_volatility_pct": 141.18,
+    "sharpe_ratio": 1.483,
+    "sortino_ratio": 3.01,
+    "calmar_ratio": 5.037,
+    "beta": 4.416,
+    "alpha": -7.109,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.484,
+    "omega_ratio": 22.839
+  },
+  "info": {
+    "symbol": "WIFUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

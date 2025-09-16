@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -49.88,
+    "yearly_returns": {
+      "1767139200": -49.88
+    },
+    "monthly_returns": {
+      "1743379200": 38.49,
+      "1745971200": 120.38,
+      "1748649600": -76.34,
+      "1751241600": -12.29,
+      "1753920000": -4.75,
+      "1756598400": -16.67,
+      "1759190400": -0.32
+    },
+    "quarterly_returns": {
+      "1743379200": 38.49,
+      "1751241600": -54.26,
+      "1759190400": -20.88
+    },
+    "annual_return_pct": -76.74
+  },
+  "risks": {
+    "annual_return_pct": -76.74,
+    "max_drawdown_pct": -84.73,
+    "max_drawdown_start": 1746403200,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 6.67,
+    "annual_volatility_pct": 127.88,
+    "sharpe_ratio": -0.481,
+    "sortino_ratio": -0.593,
+    "calmar_ratio": -0.906,
+    "beta": 4.439,
+    "alpha": 1.94,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.177,
+    "omega_ratio": 17.165
+  },
+  "info": {
+    "symbol": "LAYERUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

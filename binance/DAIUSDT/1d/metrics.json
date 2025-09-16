@@ -1,0 +1,40 @@
+{
+  "returns": {
+    "total_return_pct": -1.47,
+    "yearly_returns": {
+      "1609372800": -1.47
+    },
+    "monthly_returns": {
+      "1596153600": -0.4,
+      "1598832000": -1.08
+    },
+    "quarterly_returns": {
+      "1601424000": -1.47
+    },
+    "annual_return_pct": -23.69
+  },
+  "risks": {
+    "annual_return_pct": -23.69,
+    "max_drawdown_pct": -3.29,
+    "max_drawdown_start": 1595635200,
+    "max_drawdown_end": 1595721600,
+    "daily_volatility_pct": 0.86,
+    "annual_volatility_pct": 16.93,
+    "sharpe_ratio": -1.713,
+    "sortino_ratio": -1.328,
+    "calmar_ratio": -7.205,
+    "beta": 0.8,
+    "alpha": -0.025,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.321,
+    "omega_ratio": 9.495
+  },
+  "info": {
+    "symbol": "DAIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1595548800,
+      "end": 1597276800
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 1.19,
+    "yearly_returns": {
+      "1767139200": 1.19
+    },
+    "monthly_returns": {
+      "1743379200": -15.58,
+      "1745971200": 24.59,
+      "1748649600": -4.05,
+      "1751241600": -1.11,
+      "1753920000": -9.8,
+      "1756598400": 15.37,
+      "1759190400": -2.56
+    },
+    "quarterly_returns": {
+      "1743379200": -15.58,
+      "1751241600": 18.21,
+      "1759190400": 1.4
+    },
+    "annual_return_pct": 2.52
+  },
+  "risks": {
+    "annual_return_pct": 2.52,
+    "max_drawdown_pct": -35.07,
+    "max_drawdown_start": 1749600000,
+    "max_drawdown_end": 1752192000,
+    "daily_volatility_pct": 5.25,
+    "annual_volatility_pct": 100.58,
+    "sharpe_ratio": 0.478,
+    "sortino_ratio": 0.867,
+    "calmar_ratio": 0.072,
+    "beta": -5.78,
+    "alpha": 2.785,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.001,
+    "omega_ratio": 19.584
+  },
+  "info": {
+    "symbol": "GMXUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

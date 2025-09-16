@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -11.89,
+    "yearly_returns": {
+      "1767139200": -11.89
+    },
+    "monthly_returns": {
+      "1743379200": -3.07,
+      "1745971200": 8.29,
+      "1748649600": 21.42,
+      "1751241600": -20.14,
+      "1753920000": -4.99,
+      "1756598400": -8.54,
+      "1759190400": -0.38
+    },
+    "quarterly_returns": {
+      "1743379200": -3.07,
+      "1751241600": 5.01,
+      "1759190400": -13.43
+    },
+    "annual_return_pct": -23.45
+  },
+  "risks": {
+    "annual_return_pct": -23.45,
+    "max_drawdown_pct": -66.75,
+    "max_drawdown_start": 1749513600,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 6.63,
+    "annual_volatility_pct": 127.02,
+    "sharpe_ratio": 0.406,
+    "sortino_ratio": 0.633,
+    "calmar_ratio": -0.351,
+    "beta": 1,
+    "alpha": -0.77,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.254,
+    "omega_ratio": 19.655
+  },
+  "info": {
+    "symbol": "ANIMEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

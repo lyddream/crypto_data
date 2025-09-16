@@ -1,0 +1,41 @@
+{
+  "returns": {
+    "total_return_pct": -57.03,
+    "yearly_returns": {
+      "1767139200": -57.03
+    },
+    "monthly_returns": {
+      "1753920000": -34.01,
+      "1756598400": -32.83,
+      "1759190400": -3.04
+    },
+    "quarterly_returns": {
+      "1759190400": -57.03
+    },
+    "annual_return_pct": -99.67
+  },
+  "risks": {
+    "annual_return_pct": -99.67,
+    "max_drawdown_pct": -60.02,
+    "max_drawdown_start": 1752796800,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 5.79,
+    "annual_volatility_pct": 111.69,
+    "sharpe_ratio": -4.617,
+    "sortino_ratio": -6.024,
+    "calmar_ratio": -1.661,
+    "beta": -0.292,
+    "alpha": -2.521,
+    "information_ratio": -0.0,
+    "treynor_ratio": 3.486,
+    "omega_ratio": 12.685
+  },
+  "info": {
+    "symbol": "ERAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1752796800,
+      "end": 1757462400
+    }
+  }
+}

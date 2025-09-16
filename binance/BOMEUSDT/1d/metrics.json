@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 43.02,
+    "yearly_returns": {
+      "1767139200": 43.02
+    },
+    "monthly_returns": {
+      "1743379200": -5.84,
+      "1745971200": 13.54,
+      "1748649600": 17.79,
+      "1751241600": -7.86,
+      "1753920000": 17.56,
+      "1756598400": 1.93,
+      "1759190400": 2.87
+    },
+    "quarterly_returns": {
+      "1743379200": -5.84,
+      "1751241600": 23.22,
+      "1759190400": 23.27
+    },
+    "annual_return_pct": 112.86
+  },
+  "risks": {
+    "annual_return_pct": 112.86,
+    "max_drawdown_pct": -57.01,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 7.01,
+    "annual_volatility_pct": 134.42,
+    "sharpe_ratio": 1.201,
+    "sortino_ratio": 2.219,
+    "calmar_ratio": 1.98,
+    "beta": -3.376,
+    "alpha": 6.557,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.328,
+    "omega_ratio": 25.184
+  },
+  "info": {
+    "symbol": "BOMEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

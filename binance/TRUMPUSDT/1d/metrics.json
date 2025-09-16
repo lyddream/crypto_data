@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -21.54,
+    "yearly_returns": {
+      "1767139200": -21.54
+    },
+    "monthly_returns": {
+      "1743379200": -7.51,
+      "1745971200": 26.91,
+      "1748649600": -16.5,
+      "1751241600": -14.68,
+      "1753920000": 0.65,
+      "1756598400": -10.0,
+      "1759190400": 3.58
+    },
+    "quarterly_returns": {
+      "1743379200": -7.51,
+      "1751241600": -9.59,
+      "1759190400": -6.17
+    },
+    "annual_return_pct": -40.08
+  },
+  "risks": {
+    "annual_return_pct": -40.08,
+    "max_drawdown_pct": -47.53,
+    "max_drawdown_start": 1745712000,
+    "max_drawdown_end": 1756166400,
+    "daily_volatility_pct": 5.83,
+    "annual_volatility_pct": 111.8,
+    "sharpe_ratio": 0.038,
+    "sortino_ratio": 0.07,
+    "calmar_ratio": -0.843,
+    "beta": 124.301,
+    "alpha": -5.751,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.003,
+    "omega_ratio": 21.974
+  },
+  "info": {
+    "symbol": "TRUMPUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

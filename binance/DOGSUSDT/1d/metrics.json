@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -3.81,
+    "yearly_returns": {
+      "1767139200": -3.81
+    },
+    "monthly_returns": {
+      "1743379200": -2.49,
+      "1745971200": 6.25,
+      "1748649600": -4.01,
+      "1751241600": -5.5,
+      "1753920000": 2.28,
+      "1756598400": -2.81,
+      "1759190400": 2.96
+    },
+    "quarterly_returns": {
+      "1743379200": -2.49,
+      "1751241600": -3.62,
+      "1759190400": 2.36
+    },
+    "annual_return_pct": -7.87
+  },
+  "risks": {
+    "annual_return_pct": -7.87,
+    "max_drawdown_pct": -52.15,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 6.45,
+    "annual_volatility_pct": 123.64,
+    "sharpe_ratio": 0.528,
+    "sortino_ratio": 0.877,
+    "calmar_ratio": -0.151,
+    "beta": -3.896,
+    "alpha": 2.447,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.025,
+    "omega_ratio": 19.941
+  },
+  "info": {
+    "symbol": "DOGSUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

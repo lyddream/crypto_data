@@ -1,0 +1,55 @@
+{
+  "returns": {
+    "total_return_pct": -35.81,
+    "yearly_returns": {
+      "1577750400": -6.01,
+      "1609372800": -31.71
+    },
+    "monthly_returns": {
+      "1575072000": -3.79,
+      "1577750400": -2.31,
+      "1580428800": 24.29,
+      "1582934400": -1.74,
+      "1585612800": -3.06,
+      "1588204800": 17.72,
+      "1590883200": -0.91,
+      "1593475200": -23.01,
+      "1596153600": -4.07,
+      "1598832000": 43.22,
+      "1601424000": -27.36,
+      "1604102400": -35.63
+    },
+    "quarterly_returns": {
+      "1577750400": -6.01,
+      "1585612800": 18.39,
+      "1593475200": -10.2,
+      "1601424000": -0.21,
+      "1609372800": -35.63
+    },
+    "annual_return_pct": -37.98
+  },
+  "risks": {
+    "annual_return_pct": -37.98,
+    "max_drawdown_pct": -58.64,
+    "max_drawdown_start": 1581465600,
+    "max_drawdown_end": 1584057600,
+    "daily_volatility_pct": 5.2,
+    "annual_volatility_pct": 99.52,
+    "sharpe_ratio": 0.018,
+    "sortino_ratio": 0.022,
+    "calmar_ratio": -0.648,
+    "beta": 1,
+    "alpha": -0.418,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.4,
+    "omega_ratio": 17.641
+  },
+  "info": {
+    "symbol": "MCOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1574208000,
+      "end": 1603497600
+    }
+  }
+}

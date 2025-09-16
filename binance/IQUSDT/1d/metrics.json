@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -21.9,
+    "yearly_returns": {
+      "1767139200": -21.9
+    },
+    "monthly_returns": {
+      "1743379200": -8.46,
+      "1745971200": 6.61,
+      "1748649600": -12.68,
+      "1751241600": -10.86,
+      "1753920000": 11.78,
+      "1756598400": -13.18,
+      "1759190400": 5.95
+    },
+    "quarterly_returns": {
+      "1743379200": -8.46,
+      "1751241600": -17.02,
+      "1759190400": 2.81
+    },
+    "annual_return_pct": -40.66
+  },
+  "risks": {
+    "annual_return_pct": -40.66,
+    "max_drawdown_pct": -38.0,
+    "max_drawdown_start": 1744934400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 3.64,
+    "annual_volatility_pct": 69.86,
+    "sharpe_ratio": -0.449,
+    "sortino_ratio": -0.799,
+    "calmar_ratio": -1.07,
+    "beta": -3.514,
+    "alpha": -1.528,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.121,
+    "omega_ratio": 20.832
+  },
+  "info": {
+    "symbol": "IQUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

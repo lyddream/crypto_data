@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 14.29,
+    "yearly_returns": {
+      "1767139200": 14.29
+    },
+    "monthly_returns": {
+      "1743379200": 2.89,
+      "1745971200": 30.05,
+      "1748649600": -14.26,
+      "1751241600": -11.32,
+      "1753920000": 14.81,
+      "1756598400": -10.06,
+      "1759190400": 8.78
+    },
+    "quarterly_returns": {
+      "1743379200": 2.89,
+      "1751241600": -1.11,
+      "1759190400": 12.32
+    },
+    "annual_return_pct": 32.57
+  },
+  "risks": {
+    "annual_return_pct": 32.57,
+    "max_drawdown_pct": -48.77,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 4.96,
+    "annual_volatility_pct": 95.11,
+    "sharpe_ratio": 0.744,
+    "sortino_ratio": 1.426,
+    "calmar_ratio": 0.668,
+    "beta": -1.896,
+    "alpha": 1.648,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.161,
+    "omega_ratio": 20.479
+  },
+  "info": {
+    "symbol": "RENDERUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

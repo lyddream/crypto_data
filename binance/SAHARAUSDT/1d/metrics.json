@@ -1,0 +1,43 @@
+{
+  "returns": {
+    "total_return_pct": -0.74,
+    "yearly_returns": {
+      "1767139200": -0.74
+    },
+    "monthly_returns": {
+      "1751241600": 5.49,
+      "1753920000": -18.45,
+      "1756598400": 6.44,
+      "1759190400": 8.4
+    },
+    "quarterly_returns": {
+      "1751241600": 5.49,
+      "1759190400": -5.91
+    },
+    "annual_return_pct": -3.54
+  },
+  "risks": {
+    "annual_return_pct": -3.54,
+    "max_drawdown_pct": -45.23,
+    "max_drawdown_start": 1753315200,
+    "max_drawdown_end": 1754006400,
+    "daily_volatility_pct": 10.08,
+    "annual_volatility_pct": 193.99,
+    "sharpe_ratio": 0.767,
+    "sortino_ratio": 1.497,
+    "calmar_ratio": -0.078,
+    "beta": -1.387,
+    "alpha": 2.008,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.04,
+    "omega_ratio": 27.383
+  },
+  "info": {
+    "symbol": "SAHARAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1750982400,
+      "end": 1757462400
+    }
+  }
+}

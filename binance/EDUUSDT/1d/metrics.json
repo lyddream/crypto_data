@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -9.82,
+    "yearly_returns": {
+      "1767139200": -9.82
+    },
+    "monthly_returns": {
+      "1743379200": -19.71,
+      "1745971200": 21.84,
+      "1748649600": -12.48,
+      "1751241600": 11.87,
+      "1753920000": -4.56,
+      "1756598400": 2.76,
+      "1759190400": -3.99
+    },
+    "quarterly_returns": {
+      "1743379200": -19.71,
+      "1751241600": 19.29,
+      "1759190400": -5.84
+    },
+    "annual_return_pct": -19.61
+  },
+  "risks": {
+    "annual_return_pct": -19.61,
+    "max_drawdown_pct": -37.66,
+    "max_drawdown_start": 1747094400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.44,
+    "annual_volatility_pct": 104.21,
+    "sharpe_ratio": 0.271,
+    "sortino_ratio": 0.461,
+    "calmar_ratio": -0.521,
+    "beta": 1,
+    "alpha": -0.499,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.216,
+    "omega_ratio": 20.245
+  },
+  "info": {
+    "symbol": "EDUUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

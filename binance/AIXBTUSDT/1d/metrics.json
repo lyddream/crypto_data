@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 11.26,
+    "yearly_returns": {
+      "1767139200": 11.26
+    },
+    "monthly_returns": {
+      "1743379200": 2.0,
+      "1745971200": 43.69,
+      "1748649600": 16.73,
+      "1751241600": -22.2,
+      "1753920000": -5.3,
+      "1756598400": -19.23,
+      "1759190400": 9.28
+    },
+    "quarterly_returns": {
+      "1743379200": 2.0,
+      "1751241600": 30.5,
+      "1759190400": -16.42
+    },
+    "annual_return_pct": 25.27
+  },
+  "risks": {
+    "annual_return_pct": 25.27,
+    "max_drawdown_pct": -59.78,
+    "max_drawdown_start": 1748390400,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 7.77,
+    "annual_volatility_pct": 148.84,
+    "sharpe_ratio": 0.867,
+    "sortino_ratio": 1.482,
+    "calmar_ratio": 0.423,
+    "beta": 1,
+    "alpha": -1.058,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.233,
+    "omega_ratio": 23.539
+  },
+  "info": {
+    "symbol": "AIXBTUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

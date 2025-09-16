@@ -1,0 +1,39 @@
+{
+  "returns": {
+    "total_return_pct": -82.1,
+    "yearly_returns": {
+      "1767139200": -82.1
+    },
+    "monthly_returns": {
+      "1743379200": -82.1
+    },
+    "quarterly_returns": {
+      "1743379200": -82.1
+    },
+    "annual_return_pct": -100.0
+  },
+  "risks": {
+    "annual_return_pct": -100.0,
+    "max_drawdown_pct": -82.1,
+    "max_drawdown_start": 1742515200,
+    "max_drawdown_end": 1743206400,
+    "daily_volatility_pct": 15.75,
+    "annual_volatility_pct": 319.21,
+    "sharpe_ratio": -22.637,
+    "sortino_ratio": -22.637,
+    "calmar_ratio": -1.218,
+    "beta": 1,
+    "alpha": 71.239,
+    "information_ratio": 0.0,
+    "treynor_ratio": -1.02,
+    "omega_ratio": 0.0
+  },
+  "info": {
+    "symbol": "COMBOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1743206400
+    }
+  }
+}

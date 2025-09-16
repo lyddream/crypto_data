@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -75.47,
+    "yearly_returns": {
+      "1640908800": -0.1,
+      "1672444800": -75.44
+    },
+    "monthly_returns": {
+      "1640908800": -0.1,
+      "1643587200": -0.12,
+      "1646006400": 0.33,
+      "1648684800": -0.28,
+      "1651276800": -0.01,
+      "1653955200": -75.42
+    },
+    "quarterly_returns": {
+      "1640908800": -0.1,
+      "1648684800": -0.07,
+      "1656547200": -75.43
+    },
+    "annual_return_pct": -97.44
+  },
+  "risks": {
+    "annual_return_pct": -97.44,
+    "max_drawdown_pct": -75.57,
+    "max_drawdown_start": 1646265600,
+    "max_drawdown_end": 1652486400,
+    "daily_volatility_pct": 5.59,
+    "annual_volatility_pct": 107.14,
+    "sharpe_ratio": -2.676,
+    "sortino_ratio": -1.996,
+    "calmar_ratio": -1.289,
+    "beta": 1,
+    "alpha": 1.872,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.994,
+    "omega_ratio": 1.78
+  },
+  "info": {
+    "symbol": "USTUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1640390400,
+      "end": 1652486400
+    }
+  }
+}

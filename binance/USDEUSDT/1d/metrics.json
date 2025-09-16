@@ -1,0 +1,24 @@
+{
+  "returns": {
+    "total_return_pct": 0.0,
+    "yearly_returns": {
+      "1767139200": 0.0
+    },
+    "monthly_returns": {
+      "1759190400": 0.0
+    },
+    "quarterly_returns": {
+      "1759190400": 0.0
+    },
+    "annual_return_pct": 0
+  },
+  "risks": {},
+  "info": {
+    "symbol": "USDEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1757462400,
+      "end": 1757462400
+    }
+  }
+}

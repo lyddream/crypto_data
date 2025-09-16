@@ -1,0 +1,45 @@
+{
+  "returns": {
+    "total_return_pct": 6.69,
+    "yearly_returns": {
+      "1767139200": 6.69
+    },
+    "monthly_returns": {
+      "1745971200": 3.99,
+      "1748649600": -12.01,
+      "1751241600": -3.23,
+      "1753920000": 19.44,
+      "1756598400": -3.92,
+      "1759190400": 4.99
+    },
+    "quarterly_returns": {
+      "1751241600": -11.45,
+      "1759190400": 20.48
+    },
+    "annual_return_pct": 16.96
+  },
+  "risks": {
+    "annual_return_pct": 16.96,
+    "max_drawdown_pct": -38.95,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 4.08,
+    "annual_volatility_pct": 78.32,
+    "sharpe_ratio": 0.562,
+    "sortino_ratio": 1.018,
+    "calmar_ratio": 0.435,
+    "beta": 1,
+    "alpha": -0.291,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.15,
+    "omega_ratio": 18.402
+  },
+  "info": {
+    "symbol": "ONDOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1744416000,
+      "end": 1757462400
+    }
+  }
+}

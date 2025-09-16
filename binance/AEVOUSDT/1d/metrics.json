@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -17.86,
+    "yearly_returns": {
+      "1767139200": -17.86
+    },
+    "monthly_returns": {
+      "1743379200": -9.22,
+      "1745971200": 0.55,
+      "1748649600": -15.92,
+      "1751241600": -6.17,
+      "1753920000": 14.53,
+      "1756598400": -8.06,
+      "1759190400": 8.32
+    },
+    "quarterly_returns": {
+      "1743379200": -9.22,
+      "1751241600": -20.68,
+      "1759190400": 14.07
+    },
+    "annual_return_pct": -33.99
+  },
+  "risks": {
+    "annual_return_pct": -33.99,
+    "max_drawdown_pct": -54.45,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 6.08,
+    "annual_volatility_pct": 116.5,
+    "sharpe_ratio": 0.198,
+    "sortino_ratio": 0.317,
+    "calmar_ratio": -0.624,
+    "beta": 9.618,
+    "alpha": -2.578,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.037,
+    "omega_ratio": 19.087
+  },
+  "info": {
+    "symbol": "AEVOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

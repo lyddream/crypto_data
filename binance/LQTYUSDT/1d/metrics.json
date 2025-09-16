@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 10.54,
+    "yearly_returns": {
+      "1767139200": 10.54
+    },
+    "monthly_returns": {
+      "1743379200": -10.95,
+      "1745971200": 7.44,
+      "1748649600": -0.42,
+      "1751241600": 110.21,
+      "1753920000": -29.69,
+      "1756598400": -23.99,
+      "1759190400": 3.28
+    },
+    "quarterly_returns": {
+      "1743379200": -10.95,
+      "1751241600": 124.89,
+      "1759190400": -44.8
+    },
+    "annual_return_pct": 23.56
+  },
+  "risks": {
+    "annual_return_pct": 23.56,
+    "max_drawdown_pct": -53.4,
+    "max_drawdown_start": 1751068800,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 6.78,
+    "annual_volatility_pct": 129.92,
+    "sharpe_ratio": 0.764,
+    "sortino_ratio": 1.427,
+    "calmar_ratio": 0.441,
+    "beta": -15.827,
+    "alpha": 15.916,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.014,
+    "omega_ratio": 23.927
+  },
+  "info": {
+    "symbol": "LQTYUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "returns": {
+    "total_return_pct": 98.89,
+    "yearly_returns": {
+      "1577750400": -35.19,
+      "1609372800": 206.87
+    },
+    "monthly_returns": {
+      "1567209600": -5.74,
+      "1569801600": -30.19,
+      "1572480000": 17.97,
+      "1575072000": 7.62,
+      "1577750400": -22.42,
+      "1580428800": -3.52,
+      "1582934400": 13.3,
+      "1585612800": -6.36,
+      "1588204800": 0.88,
+      "1590883200": 62.64,
+      "1593475200": 82.73
+    },
+    "quarterly_returns": {
+      "1569801600": -34.19,
+      "1577750400": -1.51,
+      "1585612800": 2.35,
+      "1593475200": 199.82
+    },
+    "annual_return_pct": 140.63
+  },
+  "risks": {
+    "annual_return_pct": 140.63,
+    "max_drawdown_pct": -62.24,
+    "max_drawdown_start": 1566950400,
+    "max_drawdown_end": 1584057600,
+    "daily_volatility_pct": 6.76,
+    "annual_volatility_pct": 129.46,
+    "sharpe_ratio": 1.334,
+    "sortino_ratio": 1.89,
+    "calmar_ratio": 2.26,
+    "beta": -8.154,
+    "alpha": 15.47,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.17,
+    "omega_ratio": 26.856
+  },
+  "info": {
+    "symbol": "STORMUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1566950400,
+      "end": 1591660800
+    }
+  }
+}

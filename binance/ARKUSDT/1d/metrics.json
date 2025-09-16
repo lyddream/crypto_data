@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 26.98,
+    "yearly_returns": {
+      "1767139200": 26.98
+    },
+    "monthly_returns": {
+      "1743379200": -12.9,
+      "1745971200": 44.42,
+      "1748649600": -19.31,
+      "1751241600": 1.73,
+      "1753920000": 23.97,
+      "1756598400": -2.28,
+      "1759190400": 1.51
+    },
+    "quarterly_returns": {
+      "1743379200": -12.9,
+      "1751241600": 18.54,
+      "1759190400": 22.98
+    },
+    "annual_return_pct": 65.58
+  },
+  "risks": {
+    "annual_return_pct": 65.58,
+    "max_drawdown_pct": -34.73,
+    "max_drawdown_start": 1745193600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.62,
+    "annual_volatility_pct": 107.66,
+    "sharpe_ratio": 0.946,
+    "sortino_ratio": 2.051,
+    "calmar_ratio": 1.888,
+    "beta": 1,
+    "alpha": -0.383,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.636,
+    "omega_ratio": 23.764
+  },
+  "info": {
+    "symbol": "ARKUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

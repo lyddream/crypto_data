@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -38.65,
+    "yearly_returns": {
+      "1767139200": -38.65
+    },
+    "monthly_returns": {
+      "1743379200": 1.39,
+      "1745971200": -41.35,
+      "1748649600": 25.29,
+      "1751241600": -21.21,
+      "1753920000": -0.71,
+      "1756598400": 28.43,
+      "1759190400": -18.05
+    },
+    "quarterly_returns": {
+      "1743379200": 1.39,
+      "1751241600": -42.1,
+      "1759190400": 4.51
+    },
+    "annual_return_pct": -64.35
+  },
+  "risks": {
+    "annual_return_pct": -64.35,
+    "max_drawdown_pct": -52.43,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1750550400,
+    "daily_volatility_pct": 7.11,
+    "annual_volatility_pct": 136.22,
+    "sharpe_ratio": -0.109,
+    "sortino_ratio": -0.168,
+    "calmar_ratio": -1.227,
+    "beta": 50.22,
+    "alpha": 6.813,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.013,
+    "omega_ratio": 19.551
+  },
+  "info": {
+    "symbol": "CATIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

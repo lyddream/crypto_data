@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 17.09,
+    "yearly_returns": {
+      "1767139200": 17.09
+    },
+    "monthly_returns": {
+      "1743379200": -15.36,
+      "1745971200": 4.07,
+      "1748649600": -14.14,
+      "1751241600": 21.54,
+      "1753920000": 8.65,
+      "1756598400": 5.31,
+      "1759190400": 11.34
+    },
+    "quarterly_returns": {
+      "1743379200": -15.36,
+      "1751241600": 8.61,
+      "1759190400": 27.38
+    },
+    "annual_return_pct": 39.52
+  },
+  "risks": {
+    "annual_return_pct": 39.52,
+    "max_drawdown_pct": -51.54,
+    "max_drawdown_start": 1751500800,
+    "max_drawdown_end": 1754179200,
+    "daily_volatility_pct": 9.76,
+    "annual_volatility_pct": 187.08,
+    "sharpe_ratio": 0.92,
+    "sortino_ratio": 2.724,
+    "calmar_ratio": 0.767,
+    "beta": 1,
+    "alpha": -1.346,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.375,
+    "omega_ratio": 26.448
+  },
+  "info": {
+    "symbol": "HFTUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

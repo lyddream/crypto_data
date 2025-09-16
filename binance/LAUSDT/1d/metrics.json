@@ -1,0 +1,41 @@
+{
+  "returns": {
+    "total_return_pct": -29.73,
+    "yearly_returns": {
+      "1767139200": -29.73
+    },
+    "monthly_returns": {
+      "1753920000": -31.38,
+      "1756598400": -8.92,
+      "1759190400": 12.43
+    },
+    "quarterly_returns": {
+      "1759190400": -29.73
+    },
+    "annual_return_pct": -87.49
+  },
+  "risks": {
+    "annual_return_pct": -87.49,
+    "max_drawdown_pct": -43.13,
+    "max_drawdown_start": 1752105600,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 5.87,
+    "annual_volatility_pct": 113.06,
+    "sharpe_ratio": -1.323,
+    "sortino_ratio": -2.0,
+    "calmar_ratio": -2.028,
+    "beta": 8.258,
+    "alpha": 11.454,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.108,
+    "omega_ratio": 17.055
+  },
+  "info": {
+    "symbol": "LAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1752105600,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 3.39,
+    "yearly_returns": {
+      "1767139200": 3.39
+    },
+    "monthly_returns": {
+      "1743379200": 2.66,
+      "1745971200": 1.65,
+      "1748649600": -6.61,
+      "1751241600": -2.86,
+      "1753920000": 4.35,
+      "1756598400": 8.33,
+      "1759190400": -3.39
+    },
+    "quarterly_returns": {
+      "1743379200": 2.66,
+      "1751241600": -7.78,
+      "1759190400": 9.21
+    },
+    "annual_return_pct": 7.29
+  },
+  "risks": {
+    "annual_return_pct": 7.29,
+    "max_drawdown_pct": -50.77,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.83,
+    "annual_volatility_pct": 111.72,
+    "sharpe_ratio": 0.595,
+    "sortino_ratio": 1.047,
+    "calmar_ratio": 0.144,
+    "beta": -3.329,
+    "alpha": 2.266,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.016,
+    "omega_ratio": 19.661
+  },
+  "info": {
+    "symbol": "WUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

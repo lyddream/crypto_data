@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -23.61,
+    "yearly_returns": {
+      "1767139200": -23.61
+    },
+    "monthly_returns": {
+      "1743379200": -13.16,
+      "1745971200": 2.16,
+      "1748649600": -0.85,
+      "1751241600": -17.09,
+      "1753920000": 13.92,
+      "1756598400": -6.79,
+      "1759190400": -1.36
+    },
+    "quarterly_returns": {
+      "1743379200": -13.16,
+      "1751241600": -16.02,
+      "1759190400": 4.74
+    },
+    "annual_return_pct": -43.37
+  },
+  "risks": {
+    "annual_return_pct": -43.37,
+    "max_drawdown_pct": -51.75,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.84,
+    "annual_volatility_pct": 111.87,
+    "sharpe_ratio": 0.027,
+    "sortino_ratio": 0.045,
+    "calmar_ratio": -0.838,
+    "beta": 42.173,
+    "alpha": -1.715,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.011,
+    "omega_ratio": 22.943
+  },
+  "info": {
+    "symbol": "MANTAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 422.57,
+    "yearly_returns": {
+      "1767139200": 422.57
+    },
+    "monthly_returns": {
+      "1743379200": -7.42,
+      "1745971200": 86.61,
+      "1748649600": -8.76,
+      "1751241600": 38.68,
+      "1753920000": 152.28,
+      "1756598400": -16.02,
+      "1759190400": 12.83
+    },
+    "quarterly_returns": {
+      "1743379200": -7.42,
+      "1751241600": 136.12,
+      "1759190400": 139.05
+    },
+    "annual_return_pct": 3182.44
+  },
+  "risks": {
+    "annual_return_pct": 3182.44,
+    "max_drawdown_pct": -45.86,
+    "max_drawdown_start": 1743120000,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 8.88,
+    "annual_volatility_pct": 170.27,
+    "sharpe_ratio": 2.844,
+    "sortino_ratio": 7.135,
+    "calmar_ratio": 69.4,
+    "beta": 1,
+    "alpha": 26.962,
+    "information_ratio": -0.0,
+    "treynor_ratio": 31.804,
+    "omega_ratio": 29.665
+  },
+  "info": {
+    "symbol": "PENGUUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -45.11,
+    "yearly_returns": {
+      "1767139200": -45.11
+    },
+    "monthly_returns": {
+      "1743379200": -24.81,
+      "1745971200": 13.0,
+      "1748649600": -17.99,
+      "1751241600": -12.23,
+      "1753920000": 9.02,
+      "1756598400": -19.92,
+      "1759190400": 2.82
+    },
+    "quarterly_returns": {
+      "1743379200": -24.81,
+      "1751241600": -18.67,
+      "1759190400": -10.25
+    },
+    "annual_return_pct": -71.82
+  },
+  "risks": {
+    "annual_return_pct": -71.82,
+    "max_drawdown_pct": -59.72,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 6.3,
+    "annual_volatility_pct": 120.68,
+    "sharpe_ratio": -0.478,
+    "sortino_ratio": -0.792,
+    "calmar_ratio": -1.203,
+    "beta": -9.064,
+    "alpha": -5.962,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.081,
+    "omega_ratio": 20.875
+  },
+  "info": {
+    "symbol": "DYMUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

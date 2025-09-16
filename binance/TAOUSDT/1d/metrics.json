@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 33.29,
+    "yearly_returns": {
+      "1767139200": 33.29
+    },
+    "monthly_returns": {
+      "1743379200": -9.85,
+      "1745971200": 61.44,
+      "1748649600": 2.81,
+      "1751241600": -8.18,
+      "1753920000": 7.87,
+      "1756598400": -13.46,
+      "1759190400": 3.93
+    },
+    "quarterly_returns": {
+      "1743379200": -9.85,
+      "1751241600": 52.4,
+      "1759190400": -2.98
+    },
+    "annual_return_pct": 83.45
+  },
+  "risks": {
+    "annual_return_pct": 83.45,
+    "max_drawdown_pct": -34.56,
+    "max_drawdown_start": 1747958400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.15,
+    "annual_volatility_pct": 98.64,
+    "sharpe_ratio": 1.082,
+    "sortino_ratio": 1.972,
+    "calmar_ratio": 2.415,
+    "beta": 17.48,
+    "alpha": -17.844,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.047,
+    "omega_ratio": 25.391
+  },
+  "info": {
+    "symbol": "TAOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 89.86,
+    "yearly_returns": {
+      "1767139200": 89.86
+    },
+    "monthly_returns": {
+      "1743379200": -11.04,
+      "1745971200": -1.53,
+      "1748649600": 86.01,
+      "1751241600": -3.25,
+      "1753920000": 11.32,
+      "1756598400": -6.72,
+      "1759190400": 15.99
+    },
+    "quarterly_returns": {
+      "1743379200": -11.04,
+      "1751241600": 77.21,
+      "1759190400": 20.44
+    },
+    "annual_return_pct": 287.14
+  },
+  "risks": {
+    "annual_return_pct": 287.14,
+    "max_drawdown_pct": -41.68,
+    "max_drawdown_start": 1747353600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 7.9,
+    "annual_volatility_pct": 151.43,
+    "sharpe_ratio": 1.585,
+    "sortino_ratio": 3.119,
+    "calmar_ratio": 6.888,
+    "beta": -0.483,
+    "alpha": 4.01,
+    "information_ratio": 0.0,
+    "treynor_ratio": -5.904,
+    "omega_ratio": 23.759
+  },
+  "info": {
+    "symbol": "ETHFIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

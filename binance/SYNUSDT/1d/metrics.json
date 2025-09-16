@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -31.56,
+    "yearly_returns": {
+      "1767139200": -31.56
+    },
+    "monthly_returns": {
+      "1743379200": -7.46,
+      "1745971200": 65.89,
+      "1748649600": -41.81,
+      "1751241600": -38.3,
+      "1753920000": 26.68,
+      "1756598400": -1.35,
+      "1759190400": -0.64
+    },
+    "quarterly_returns": {
+      "1743379200": -7.46,
+      "1751241600": -40.44,
+      "1759190400": 24.17
+    },
+    "annual_return_pct": -55.1
+  },
+  "risks": {
+    "annual_return_pct": -55.1,
+    "max_drawdown_pct": -75.51,
+    "max_drawdown_start": 1745712000,
+    "max_drawdown_end": 1751760000,
+    "daily_volatility_pct": 8.38,
+    "annual_volatility_pct": 160.66,
+    "sharpe_ratio": 0.222,
+    "sortino_ratio": 0.484,
+    "calmar_ratio": -0.73,
+    "beta": 20.694,
+    "alpha": -7.96,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.028,
+    "omega_ratio": 25.357
+  },
+  "info": {
+    "symbol": "SYNUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 38.44,
+    "yearly_returns": {
+      "1767139200": 38.44
+    },
+    "monthly_returns": {
+      "1743379200": -23.99,
+      "1745971200": 14.7,
+      "1748649600": 75.72,
+      "1751241600": -2.25,
+      "1753920000": 6.07,
+      "1756598400": -15.73,
+      "1759190400": 3.42
+    },
+    "quarterly_returns": {
+      "1743379200": -23.99,
+      "1751241600": 97.02,
+      "1759190400": -7.56
+    },
+    "annual_return_pct": 98.71
+  },
+  "risks": {
+    "annual_return_pct": 98.71,
+    "max_drawdown_pct": -49.79,
+    "max_drawdown_start": 1747612800,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 8.95,
+    "annual_volatility_pct": 171.57,
+    "sharpe_ratio": 1.187,
+    "sortino_ratio": 2.426,
+    "calmar_ratio": 1.982,
+    "beta": 7.757,
+    "alpha": -14.836,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.125,
+    "omega_ratio": 22.641
+  },
+  "info": {
+    "symbol": "NEIROUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

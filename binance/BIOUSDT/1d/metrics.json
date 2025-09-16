@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 74.97,
+    "yearly_returns": {
+      "1767139200": 74.97
+    },
+    "monthly_returns": {
+      "1743379200": -8.58,
+      "1745971200": -9.51,
+      "1748649600": -11.79,
+      "1751241600": -12.08,
+      "1753920000": 24.91,
+      "1756598400": 139.59,
+      "1759190400": -8.87
+    },
+    "quarterly_returns": {
+      "1743379200": -8.58,
+      "1751241600": -29.82,
+      "1759190400": 172.71
+    },
+    "annual_return_pct": 225.81
+  },
+  "risks": {
+    "annual_return_pct": 225.81,
+    "max_drawdown_pct": -57.0,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1744761600,
+    "daily_volatility_pct": 9.98,
+    "annual_volatility_pct": 191.35,
+    "sharpe_ratio": 1.472,
+    "sortino_ratio": 3.509,
+    "calmar_ratio": 3.962,
+    "beta": 7.399,
+    "alpha": -18.595,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.302,
+    "omega_ratio": 30.911
+  },
+  "info": {
+    "symbol": "BIOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

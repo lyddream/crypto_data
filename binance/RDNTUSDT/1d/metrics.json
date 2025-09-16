@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -20.41,
+    "yearly_returns": {
+      "1767139200": -20.41
+    },
+    "monthly_returns": {
+      "1743379200": -15.78,
+      "1745971200": 12.23,
+      "1748649600": -8.59,
+      "1751241600": -7.61,
+      "1753920000": 3.86,
+      "1756598400": -4.49,
+      "1759190400": 0.52
+    },
+    "quarterly_returns": {
+      "1743379200": -15.78,
+      "1751241600": -5.22,
+      "1759190400": -0.28
+    },
+    "annual_return_pct": -38.24
+  },
+  "risks": {
+    "annual_return_pct": -38.24,
+    "max_drawdown_pct": -44.66,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1751673600,
+    "daily_volatility_pct": 4.95,
+    "annual_volatility_pct": 94.79,
+    "sharpe_ratio": -0.059,
+    "sortino_ratio": -0.092,
+    "calmar_ratio": -0.856,
+    "beta": 1,
+    "alpha": -0.347,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.402,
+    "omega_ratio": 19.293
+  },
+  "info": {
+    "symbol": "RDNTUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

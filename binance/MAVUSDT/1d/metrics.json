@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -16.51,
+    "yearly_returns": {
+      "1767139200": -16.51
+    },
+    "monthly_returns": {
+      "1743379200": -11.75,
+      "1745971200": -10.78,
+      "1748649600": -12.04,
+      "1751241600": -11.5,
+      "1753920000": 6.98,
+      "1756598400": 30.13,
+      "1759190400": -2.15
+    },
+    "quarterly_returns": {
+      "1743379200": -11.75,
+      "1751241600": -30.55,
+      "1759190400": 36.22
+    },
+    "annual_return_pct": -31.68
+  },
+  "risks": {
+    "annual_return_pct": -31.68,
+    "max_drawdown_pct": -53.04,
+    "max_drawdown_start": 1742860800,
+    "max_drawdown_end": 1752019200,
+    "daily_volatility_pct": 6.13,
+    "annual_volatility_pct": 117.4,
+    "sharpe_ratio": 0.239,
+    "sortino_ratio": 0.403,
+    "calmar_ratio": -0.597,
+    "beta": 1,
+    "alpha": -0.617,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.337,
+    "omega_ratio": 19.155
+  },
+  "info": {
+    "symbol": "MAVUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "returns": {
+    "total_return_pct": -95.11,
+    "yearly_returns": {
+      "1767139200": -95.11
+    },
+    "monthly_returns": {
+      "1743379200": -17.14,
+      "1745971200": -67.19,
+      "1748649600": -82.0
+    },
+    "quarterly_returns": {
+      "1743379200": -17.14,
+      "1751241600": -94.09
+    },
+    "annual_return_pct": -100.0
+  },
+  "risks": {
+    "annual_return_pct": -100.0,
+    "max_drawdown_pct": -95.11,
+    "max_drawdown_start": 1742515200,
+    "max_drawdown_end": 1746230400,
+    "daily_volatility_pct": 23.4,
+    "annual_volatility_pct": 452.46,
+    "sharpe_ratio": -3.091,
+    "sortino_ratio": -4.082,
+    "calmar_ratio": -1.051,
+    "beta": 0.0,
+    "alpha": -1.02,
+    "information_ratio": -0.0,
+    "treynor_ratio": Infinity,
+    "omega_ratio": 21.541
+  },
+  "info": {
+    "symbol": "VIBUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1746230400
+    }
+  }
+}

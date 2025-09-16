@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 17.41,
+    "yearly_returns": {
+      "1767139200": 17.41
+    },
+    "monthly_returns": {
+      "1743379200": -15.38,
+      "1745971200": -0.45,
+      "1748649600": 29.22,
+      "1751241600": -7.42,
+      "1753920000": 13.87,
+      "1756598400": 1.42,
+      "1759190400": 0.89
+    },
+    "quarterly_returns": {
+      "1743379200": -15.38,
+      "1751241600": 19.09,
+      "1759190400": 16.51
+    },
+    "annual_return_pct": 40.34
+  },
+  "risks": {
+    "annual_return_pct": 40.34,
+    "max_drawdown_pct": -46.03,
+    "max_drawdown_start": 1742860800,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 6.72,
+    "annual_volatility_pct": 128.89,
+    "sharpe_ratio": 0.871,
+    "sortino_ratio": 1.535,
+    "calmar_ratio": 0.876,
+    "beta": -3.052,
+    "alpha": 3.809,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.126,
+    "omega_ratio": 24.769
+  },
+  "info": {
+    "symbol": "SSVUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

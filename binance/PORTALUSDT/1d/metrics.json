@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -56.35,
+    "yearly_returns": {
+      "1767139200": -56.35
+    },
+    "monthly_returns": {
+      "1743379200": -12.5,
+      "1745971200": 0.7,
+      "1748649600": -44.19,
+      "1751241600": -34.38,
+      "1753920000": 57.78,
+      "1756598400": -12.88,
+      "1759190400": -1.62
+    },
+    "quarterly_returns": {
+      "1743379200": -12.5,
+      "1751241600": -63.11,
+      "1759190400": 35.24
+    },
+    "annual_return_pct": -82.63
+  },
+  "risks": {
+    "annual_return_pct": -82.63,
+    "max_drawdown_pct": -73.1,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 7.39,
+    "annual_volatility_pct": 141.55,
+    "sharpe_ratio": -0.579,
+    "sortino_ratio": -1.003,
+    "calmar_ratio": -1.13,
+    "beta": -10.821,
+    "alpha": -9.711,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.078,
+    "omega_ratio": 18.668
+  },
+  "info": {
+    "symbol": "PORTALUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

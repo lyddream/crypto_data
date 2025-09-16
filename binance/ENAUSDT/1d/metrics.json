@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 110.24,
+    "yearly_returns": {
+      "1767139200": 110.24
+    },
+    "monthly_returns": {
+      "1743379200": -3.62,
+      "1745971200": -16.04,
+      "1748649600": -3.06,
+      "1751241600": -7.51,
+      "1753920000": 118.46,
+      "1756598400": 7.61,
+      "1759190400": 23.25
+    },
+    "quarterly_returns": {
+      "1743379200": -3.62,
+      "1751241600": -24.72,
+      "1759190400": 189.76
+    },
+    "annual_return_pct": 380.12
+  },
+  "risks": {
+    "annual_return_pct": 380.12,
+    "max_drawdown_pct": -47.59,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 7.29,
+    "annual_volatility_pct": 139.73,
+    "sharpe_ratio": 1.793,
+    "sortino_ratio": 3.684,
+    "calmar_ratio": 7.987,
+    "beta": 1,
+    "alpha": 1.276,
+    "information_ratio": -0.0,
+    "treynor_ratio": 3.781,
+    "omega_ratio": 20.083
+  },
+  "info": {
+    "symbol": "ENAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

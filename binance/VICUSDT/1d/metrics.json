@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -10.48,
+    "yearly_returns": {
+      "1767139200": -10.48
+    },
+    "monthly_returns": {
+      "1743379200": -16.01,
+      "1745971200": 2.22,
+      "1748649600": -17.76,
+      "1751241600": -10.91,
+      "1753920000": 86.24,
+      "1756598400": -24.76,
+      "1759190400": 1.56
+    },
+    "quarterly_returns": {
+      "1743379200": -16.01,
+      "1751241600": -25.1,
+      "1759190400": 42.3
+    },
+    "annual_return_pct": -20.85
+  },
+  "risks": {
+    "annual_return_pct": -20.85,
+    "max_drawdown_pct": -48.17,
+    "max_drawdown_start": 1752192000,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 8.23,
+    "annual_volatility_pct": 157.81,
+    "sharpe_ratio": 0.473,
+    "sortino_ratio": 1.137,
+    "calmar_ratio": -0.433,
+    "beta": 3.422,
+    "alpha": -2.78,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.067,
+    "omega_ratio": 22.362
+  },
+  "info": {
+    "symbol": "VICUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

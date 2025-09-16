@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -24.72,
+    "yearly_returns": {
+      "1767139200": -24.72
+    },
+    "monthly_returns": {
+      "1743379200": -3.91,
+      "1745971200": 5.03,
+      "1748649600": -18.99,
+      "1751241600": -15.13,
+      "1753920000": 24.66,
+      "1756598400": -17.3,
+      "1759190400": 5.23
+    },
+    "quarterly_returns": {
+      "1743379200": -3.91,
+      "1751241600": -27.78,
+      "1759190400": 8.49
+    },
+    "annual_return_pct": -45.09
+  },
+  "risks": {
+    "annual_return_pct": -45.09,
+    "max_drawdown_pct": -49.14,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 4.66,
+    "annual_volatility_pct": 89.31,
+    "sharpe_ratio": -0.255,
+    "sortino_ratio": -0.44,
+    "calmar_ratio": -0.917,
+    "beta": 1,
+    "alpha": -0.243,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.471,
+    "omega_ratio": 19.241
+  },
+  "info": {
+    "symbol": "BLURUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

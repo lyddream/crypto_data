@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -8.04,
+    "yearly_returns": {
+      "1767139200": -8.04
+    },
+    "monthly_returns": {
+      "1743379200": -6.66,
+      "1745971200": -0.3,
+      "1748649600": -5.84,
+      "1751241600": 0.45,
+      "1753920000": 4.16,
+      "1756598400": -1.47,
+      "1759190400": 1.8
+    },
+    "quarterly_returns": {
+      "1743379200": -6.66,
+      "1751241600": -5.7,
+      "1759190400": 4.47
+    },
+    "annual_return_pct": -16.23
+  },
+  "risks": {
+    "annual_return_pct": -16.23,
+    "max_drawdown_pct": -26.06,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 3.08,
+    "annual_volatility_pct": 58.98,
+    "sharpe_ratio": -0.042,
+    "sortino_ratio": -0.063,
+    "calmar_ratio": -0.623,
+    "beta": 46.037,
+    "alpha": 0.955,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.004,
+    "omega_ratio": 19.821
+  },
+  "info": {
+    "symbol": "LUNCUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

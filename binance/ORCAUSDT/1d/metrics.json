@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 44.61,
+    "yearly_returns": {
+      "1767139200": 44.61
+    },
+    "monthly_returns": {
+      "1743379200": 47.5,
+      "1745971200": 25.2,
+      "1748649600": -8.48,
+      "1751241600": -22.94,
+      "1753920000": 17.4,
+      "1756598400": -3.78,
+      "1759190400": -1.7
+    },
+    "quarterly_returns": {
+      "1743379200": 47.5,
+      "1751241600": -11.71,
+      "1759190400": 11.04
+    },
+    "annual_return_pct": 117.88
+  },
+  "risks": {
+    "annual_return_pct": 117.88,
+    "max_drawdown_pct": -47.89,
+    "max_drawdown_start": 1742601600,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 11.86,
+    "annual_volatility_pct": 227.34,
+    "sharpe_ratio": 1.126,
+    "sortino_ratio": 3.747,
+    "calmar_ratio": 2.461,
+    "beta": 6.647,
+    "alpha": -15.862,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.174,
+    "omega_ratio": 27.648
+  },
+  "info": {
+    "symbol": "ORCAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

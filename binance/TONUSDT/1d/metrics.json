@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -16.42,
+    "yearly_returns": {
+      "1767139200": -16.42
+    },
+    "monthly_returns": {
+      "1743379200": 5.19,
+      "1745971200": -18.16,
+      "1748649600": -3.11,
+      "1751241600": -5.67,
+      "1753920000": 16.92,
+      "1756598400": -8.19,
+      "1759190400": -1.06
+    },
+    "quarterly_returns": {
+      "1743379200": 5.19,
+      "1751241600": -25.19,
+      "1759190400": 6.21
+    },
+    "annual_return_pct": -31.53
+  },
+  "risks": {
+    "annual_return_pct": -31.53,
+    "max_drawdown_pct": -33.51,
+    "max_drawdown_start": 1743465600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 3.28,
+    "annual_volatility_pct": 62.93,
+    "sharpe_ratio": -0.323,
+    "sortino_ratio": -0.478,
+    "calmar_ratio": -0.941,
+    "beta": 1,
+    "alpha": -0.132,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.335,
+    "omega_ratio": 15.473
+  },
+  "info": {
+    "symbol": "TONUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

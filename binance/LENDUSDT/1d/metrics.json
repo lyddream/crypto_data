@@ -1,0 +1,46 @@
+{
+  "returns": {
+    "total_return_pct": 710.83,
+    "yearly_returns": {
+      "1609372800": 710.83
+    },
+    "monthly_returns": {
+      "1590883200": -0.2,
+      "1593475200": 95.75,
+      "1596153600": 170.06,
+      "1598832000": 134.0,
+      "1601424000": -31.59,
+      "1604102400": -3.98
+    },
+    "quarterly_returns": {
+      "1593475200": 95.35,
+      "1601424000": 332.29,
+      "1609372800": -3.98
+    },
+    "annual_return_pct": 16239.74
+  },
+  "risks": {
+    "annual_return_pct": 16239.74,
+    "max_drawdown_pct": -46.88,
+    "max_drawdown_start": 1598486400,
+    "max_drawdown_end": 1602028800,
+    "daily_volatility_pct": 9.41,
+    "annual_volatility_pct": 180.35,
+    "sharpe_ratio": 3.724,
+    "sortino_ratio": 6.751,
+    "calmar_ratio": 346.405,
+    "beta": 1.92,
+    "alpha": 149.482,
+    "information_ratio": -0.0,
+    "treynor_ratio": 84.572,
+    "omega_ratio": 26.169
+  },
+  "info": {
+    "symbol": "LENDUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1589587200,
+      "end": 1602547200
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -65.65,
+    "yearly_returns": {
+      "1767139200": -65.65
+    },
+    "monthly_returns": {
+      "1743379200": 3.98,
+      "1745971200": 17.79,
+      "1748649600": -24.32,
+      "1751241600": -63.72,
+      "1753920000": 8.89,
+      "1756598400": -8.03,
+      "1759190400": 1.97
+    },
+    "quarterly_returns": {
+      "1743379200": 3.98,
+      "1751241600": -67.66,
+      "1759190400": 2.12
+    },
+    "annual_return_pct": -89.53
+  },
+  "risks": {
+    "annual_return_pct": -89.53,
+    "max_drawdown_pct": -76.98,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 5.03,
+    "annual_volatility_pct": 96.43,
+    "sharpe_ratio": -1.86,
+    "sortino_ratio": -2.219,
+    "calmar_ratio": -1.163,
+    "beta": 1,
+    "alpha": 0.878,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.915,
+    "omega_ratio": 16.17
+  },
+  "info": {
+    "symbol": "HMSTRUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 21.02,
+    "yearly_returns": {
+      "1767139200": 21.02
+    },
+    "monthly_returns": {
+      "1743379200": -18.69,
+      "1745971200": -1.49,
+      "1748649600": 39.09,
+      "1751241600": -5.59,
+      "1753920000": 3.62,
+      "1756598400": -3.41,
+      "1759190400": 14.95
+    },
+    "quarterly_returns": {
+      "1743379200": -18.69,
+      "1751241600": 29.36,
+      "1759190400": 15.05
+    },
+    "annual_return_pct": 49.6
+  },
+  "risks": {
+    "annual_return_pct": 49.6,
+    "max_drawdown_pct": -42.66,
+    "max_drawdown_start": 1742688000,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 7.67,
+    "annual_volatility_pct": 147.04,
+    "sharpe_ratio": 0.951,
+    "sortino_ratio": 1.928,
+    "calmar_ratio": 1.163,
+    "beta": -2.25,
+    "alpha": 3.624,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.212,
+    "omega_ratio": 23.953
+  },
+  "info": {
+    "symbol": "EIGENUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

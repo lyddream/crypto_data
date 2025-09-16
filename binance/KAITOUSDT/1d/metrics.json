@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -7.74,
+    "yearly_returns": {
+      "1767139200": -7.74
+    },
+    "monthly_returns": {
+      "1743379200": -23.86,
+      "1745971200": -20.61,
+      "1748649600": 126.2,
+      "1751241600": -14.48,
+      "1753920000": -24.87,
+      "1756598400": -11.58,
+      "1759190400": 18.76
+    },
+    "quarterly_returns": {
+      "1743379200": -23.86,
+      "1751241600": 53.58,
+      "1759190400": -21.11
+    },
+    "annual_return_pct": -15.65
+  },
+  "risks": {
+    "annual_return_pct": -15.65,
+    "max_drawdown_pct": -58.04,
+    "max_drawdown_start": 1748390400,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 8.02,
+    "annual_volatility_pct": 153.68,
+    "sharpe_ratio": 0.58,
+    "sortino_ratio": 1.161,
+    "calmar_ratio": -0.27,
+    "beta": 1,
+    "alpha": -1.068,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.177,
+    "omega_ratio": 20.306
+  },
+  "info": {
+    "symbol": "KAITOUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

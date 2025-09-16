@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 36.41,
+    "yearly_returns": {
+      "1767139200": 36.41
+    },
+    "monthly_returns": {
+      "1743379200": -11.63,
+      "1745971200": -1.23,
+      "1748649600": 1.68,
+      "1751241600": 10.11,
+      "1753920000": 13.16,
+      "1756598400": 20.17,
+      "1759190400": 2.66
+    },
+    "quarterly_returns": {
+      "1743379200": -11.63,
+      "1751241600": 10.57,
+      "1759190400": 39.61
+    },
+    "annual_return_pct": 92.62
+  },
+  "risks": {
+    "annual_return_pct": 92.62,
+    "max_drawdown_pct": -44.69,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.95,
+    "annual_volatility_pct": 113.97,
+    "sharpe_ratio": 1.109,
+    "sortino_ratio": 2.112,
+    "calmar_ratio": 2.072,
+    "beta": 1,
+    "alpha": -0.358,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.906,
+    "omega_ratio": 20.347
+  },
+  "info": {
+    "symbol": "ARBUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

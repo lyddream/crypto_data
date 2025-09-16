@@ -1,0 +1,39 @@
+{
+  "returns": {
+    "total_return_pct": -22.19,
+    "yearly_returns": {
+      "1767139200": -22.19
+    },
+    "monthly_returns": {
+      "1759190400": -22.19
+    },
+    "quarterly_returns": {
+      "1759190400": -22.19
+    },
+    "annual_return_pct": -100.0
+  },
+  "risks": {
+    "annual_return_pct": -100.0,
+    "max_drawdown_pct": -22.19,
+    "max_drawdown_start": 1757376000,
+    "max_drawdown_end": 1757462400,
+    "daily_volatility_pct": 0,
+    "annual_volatility_pct": 0.0,
+    "sharpe_ratio": 0,
+    "sortino_ratio": -0.0,
+    "calmar_ratio": -4.507,
+    "beta": NaN,
+    "alpha": NaN,
+    "information_ratio": 0.0,
+    "treynor_ratio": NaN,
+    "omega_ratio": 0.0
+  },
+  "info": {
+    "symbol": "OPENUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1757376000,
+      "end": 1757462400
+    }
+  }
+}

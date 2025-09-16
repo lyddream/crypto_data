@@ -1,0 +1,53 @@
+{
+  "returns": {
+    "total_return_pct": -98.05,
+    "yearly_returns": {
+      "1672444800": -98.05
+    },
+    "monthly_returns": {
+      "1643587200": -5.25,
+      "1646006400": 139.24,
+      "1648684800": -22.67,
+      "1651276800": -39.11,
+      "1653955200": -84.43,
+      "1656547200": -30.19,
+      "1659225600": -39.22,
+      "1661904000": -27.77,
+      "1664496000": 9.5,
+      "1667174400": -4.73,
+      "1669766400": -39.07,
+      "1672444800": -39.87
+    },
+    "quarterly_returns": {
+      "1648684800": 75.29,
+      "1656547200": -93.38,
+      "1664496000": -51.93,
+      "1672444800": -65.09
+    },
+    "annual_return_pct": -98.62
+  },
+  "risks": {
+    "annual_return_pct": -98.62,
+    "max_drawdown_pct": -99.52,
+    "max_drawdown_start": 1646524800,
+    "max_drawdown_end": 1671926400,
+    "daily_volatility_pct": 20.41,
+    "annual_volatility_pct": 390.68,
+    "sharpe_ratio": 0.206,
+    "sortino_ratio": 0.446,
+    "calmar_ratio": -0.991,
+    "beta": -31.333,
+    "alpha": 24.23,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.032,
+    "omega_ratio": 25.7
+  },
+  "info": {
+    "symbol": "ANCUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1643155200,
+      "end": 1672185600
+    }
+  }
+}

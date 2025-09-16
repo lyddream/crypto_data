@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -46.05,
+    "yearly_returns": {
+      "1767139200": -46.05
+    },
+    "monthly_returns": {
+      "1743379200": -3.13,
+      "1745971200": -15.68,
+      "1748649600": -21.37,
+      "1751241600": -28.72,
+      "1753920000": 16.43,
+      "1756598400": -8.29,
+      "1759190400": 10.38
+    },
+    "quarterly_returns": {
+      "1743379200": -3.13,
+      "1751241600": -52.74,
+      "1759190400": 17.86
+    },
+    "annual_return_pct": -72.82
+  },
+  "risks": {
+    "annual_return_pct": -72.82,
+    "max_drawdown_pct": -63.55,
+    "max_drawdown_start": 1743120000,
+    "max_drawdown_end": 1751414400,
+    "daily_volatility_pct": 5.47,
+    "annual_volatility_pct": 104.84,
+    "sharpe_ratio": -0.743,
+    "sortino_ratio": -1.237,
+    "calmar_ratio": -1.146,
+    "beta": 1,
+    "alpha": 0.031,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.748,
+    "omega_ratio": 17.638
+  },
+  "info": {
+    "symbol": "TIAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

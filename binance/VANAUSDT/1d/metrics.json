@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -30.41,
+    "yearly_returns": {
+      "1767139200": -30.41
+    },
+    "monthly_returns": {
+      "1743379200": -3.39,
+      "1745971200": -4.58,
+      "1748649600": 2.68,
+      "1751241600": -22.65,
+      "1753920000": -2.3,
+      "1756598400": -8.07,
+      "1759190400": 5.82
+    },
+    "quarterly_returns": {
+      "1743379200": -3.39,
+      "1751241600": -24.21,
+      "1759190400": -4.95
+    },
+    "annual_return_pct": -53.48
+  },
+  "risks": {
+    "annual_return_pct": -53.48,
+    "max_drawdown_pct": -50.52,
+    "max_drawdown_start": 1742601600,
+    "max_drawdown_end": 1757030400,
+    "daily_volatility_pct": 5.25,
+    "annual_volatility_pct": 100.69,
+    "sharpe_ratio": -0.28,
+    "sortino_ratio": -0.438,
+    "calmar_ratio": -1.059,
+    "beta": -27.006,
+    "alpha": -8.18,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.021,
+    "omega_ratio": 17.067
+  },
+  "info": {
+    "symbol": "VANAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "returns": {
+    "total_return_pct": -40.67,
+    "yearly_returns": {
+      "1767139200": -40.67
+    },
+    "monthly_returns": {
+      "1745971200": 3.81,
+      "1748649600": -30.22,
+      "1751241600": -18.46,
+      "1753920000": 19.12,
+      "1756598400": -22.4,
+      "1759190400": 8.68
+    },
+    "quarterly_returns": {
+      "1751241600": -40.94,
+      "1759190400": 0.46
+    },
+    "annual_return_pct": -71.47
+  },
+  "risks": {
+    "annual_return_pct": -71.47,
+    "max_drawdown_pct": -71.12,
+    "max_drawdown_start": 1744502400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 7.53,
+    "annual_volatility_pct": 144.47,
+    "sharpe_ratio": -0.191,
+    "sortino_ratio": -0.371,
+    "calmar_ratio": -1.005,
+    "beta": 1,
+    "alpha": -0.459,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.735,
+    "omega_ratio": 21.337
+  },
+  "info": {
+    "symbol": "BABYUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1744329600,
+      "end": 1757462400
+    }
+  }
+}

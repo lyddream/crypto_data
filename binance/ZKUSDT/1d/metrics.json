@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -15.79,
+    "yearly_returns": {
+      "1767139200": -15.79
+    },
+    "monthly_returns": {
+      "1743379200": -6.17,
+      "1745971200": -11.66,
+      "1748649600": -11.34,
+      "1751241600": -4.29,
+      "1753920000": 9.81,
+      "1756598400": 9.37,
+      "1759190400": -0.32
+    },
+    "quarterly_returns": {
+      "1743379200": -6.17,
+      "1751241600": -25.04,
+      "1759190400": 19.72
+    },
+    "annual_return_pct": -30.43
+  },
+  "risks": {
+    "annual_return_pct": -30.43,
+    "max_drawdown_pct": -52.8,
+    "max_drawdown_start": 1742860800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.78,
+    "annual_volatility_pct": 110.83,
+    "sharpe_ratio": 0.192,
+    "sortino_ratio": 0.366,
+    "calmar_ratio": -0.576,
+    "beta": 32.37,
+    "alpha": -7.214,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.01,
+    "omega_ratio": 20.426
+  },
+  "info": {
+    "symbol": "ZKUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

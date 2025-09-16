@@ -1,0 +1,45 @@
+{
+  "returns": {
+    "total_return_pct": 16.52,
+    "yearly_returns": {
+      "1767139200": 16.52
+    },
+    "monthly_returns": {
+      "1745971200": -27.77,
+      "1748649600": -34.0,
+      "1751241600": -17.56,
+      "1753920000": 314.07,
+      "1756598400": -30.65,
+      "1759190400": 3.23
+    },
+    "quarterly_returns": {
+      "1751241600": -60.69,
+      "1759190400": 196.44
+    },
+    "annual_return_pct": 49.01
+  },
+  "risks": {
+    "annual_return_pct": 49.01,
+    "max_drawdown_pct": -65.82,
+    "max_drawdown_start": 1745366400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 33.9,
+    "annual_volatility_pct": 650.1,
+    "sharpe_ratio": 1.119,
+    "sortino_ratio": 9.378,
+    "calmar_ratio": 0.745,
+    "beta": -0.607,
+    "alpha": 4.888,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.774,
+    "omega_ratio": 36.747
+  },
+  "info": {
+    "symbol": "HYPERUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1745366400,
+      "end": 1757462400
+    }
+  }
+}

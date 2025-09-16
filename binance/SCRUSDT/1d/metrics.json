@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -3.98,
+    "yearly_returns": {
+      "1767139200": -3.98
+    },
+    "monthly_returns": {
+      "1743379200": -19.6,
+      "1745971200": 10.25,
+      "1748649600": -11.54,
+      "1751241600": -3.62,
+      "1753920000": 14.29,
+      "1756598400": 12.83,
+      "1759190400": -1.46
+    },
+    "quarterly_returns": {
+      "1743379200": -19.6,
+      "1751241600": -6.01,
+      "1759190400": 27.07
+    },
+    "annual_return_pct": -8.21
+  },
+  "risks": {
+    "annual_return_pct": -8.21,
+    "max_drawdown_pct": -51.01,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.93,
+    "annual_volatility_pct": 113.61,
+    "sharpe_ratio": 0.462,
+    "sortino_ratio": 0.828,
+    "calmar_ratio": -0.161,
+    "beta": 1,
+    "alpha": -0.627,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.102,
+    "omega_ratio": 23.786
+  },
+  "info": {
+    "symbol": "SCRUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "returns": {
+    "total_return_pct": -11.75,
+    "yearly_returns": {
+      "1767139200": -11.75
+    },
+    "monthly_returns": {
+      "1756598400": -1.86,
+      "1759190400": -10.07
+    },
+    "quarterly_returns": {
+      "1759190400": -11.75
+    },
+    "annual_return_pct": -72.86
+  },
+  "risks": {
+    "annual_return_pct": -72.86,
+    "max_drawdown_pct": -47.38,
+    "max_drawdown_start": 1754956800,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 8.75,
+    "annual_volatility_pct": 169.69,
+    "sharpe_ratio": -0.043,
+    "sortino_ratio": -0.111,
+    "calmar_ratio": -1.538,
+    "beta": -102.4,
+    "alpha": -8.274,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.007,
+    "omega_ratio": 28.942
+  },
+  "info": {
+    "symbol": "PROVEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1754438400,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 43.86,
+    "yearly_returns": {
+      "1767139200": 43.86
+    },
+    "monthly_returns": {
+      "1743379200": -5.13,
+      "1745971200": 11.58,
+      "1748649600": -9.43,
+      "1751241600": 64.09,
+      "1753920000": -8.32,
+      "1756598400": -5.27,
+      "1759190400": 5.29
+    },
+    "quarterly_returns": {
+      "1743379200": -5.13,
+      "1751241600": 65.83,
+      "1759190400": -8.56
+    },
+    "annual_return_pct": 115.52
+  },
+  "risks": {
+    "annual_return_pct": 115.52,
+    "max_drawdown_pct": -34.06,
+    "max_drawdown_start": 1750723200,
+    "max_drawdown_end": 1754265600,
+    "daily_volatility_pct": 4.8,
+    "annual_volatility_pct": 92.0,
+    "sharpe_ratio": 1.246,
+    "sortino_ratio": 2.472,
+    "calmar_ratio": 3.391,
+    "beta": 1,
+    "alpha": -0.011,
+    "information_ratio": -0.0,
+    "treynor_ratio": 1.135,
+    "omega_ratio": 23.309
+  },
+  "info": {
+    "symbol": "KAIAUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

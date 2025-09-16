@@ -1,0 +1,40 @@
+{
+  "returns": {
+    "total_return_pct": 10.57,
+    "yearly_returns": {
+      "1767139200": 10.57
+    },
+    "monthly_returns": {
+      "1756598400": -11.35,
+      "1759190400": 24.72
+    },
+    "quarterly_returns": {
+      "1759190400": 10.57
+    },
+    "annual_return_pct": 430.05
+  },
+  "risks": {
+    "annual_return_pct": 430.05,
+    "max_drawdown_pct": -16.41,
+    "max_drawdown_start": 1756080000,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 5.85,
+    "annual_volatility_pct": 114.4,
+    "sharpe_ratio": 2.058,
+    "sortino_ratio": 2.829,
+    "calmar_ratio": 26.201,
+    "beta": 2.045,
+    "alpha": -0.536,
+    "information_ratio": -0.0,
+    "treynor_ratio": 2.093,
+    "omega_ratio": 21.938
+  },
+  "info": {
+    "symbol": "PLUMEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1755561600,
+      "end": 1757462400
+    }
+  }
+}

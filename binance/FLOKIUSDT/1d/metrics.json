@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 53.08,
+    "yearly_returns": {
+      "1767139200": 53.08
+    },
+    "monthly_returns": {
+      "1743379200": -8.33,
+      "1745971200": 44.86,
+      "1748649600": -0.65,
+      "1751241600": -5.47,
+      "1753920000": 42.73,
+      "1756598400": -16.02,
+      "1759190400": 2.4
+    },
+    "quarterly_returns": {
+      "1743379200": -8.33,
+      "1751241600": 36.05,
+      "1759190400": 22.75
+    },
+    "annual_return_pct": 145.69
+  },
+  "risks": {
+    "annual_return_pct": 145.69,
+    "max_drawdown_pct": -44.23,
+    "max_drawdown_start": 1747180800,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 6.34,
+    "annual_volatility_pct": 121.55,
+    "sharpe_ratio": 1.313,
+    "sortino_ratio": 2.589,
+    "calmar_ratio": 3.294,
+    "beta": 3.214,
+    "alpha": -3.691,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.447,
+    "omega_ratio": 23.911
+  },
+  "info": {
+    "symbol": "FLOKIUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

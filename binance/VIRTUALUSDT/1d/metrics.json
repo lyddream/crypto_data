@@ -1,0 +1,45 @@
+{
+  "returns": {
+    "total_return_pct": 138.11,
+    "yearly_returns": {
+      "1767139200": 138.11
+    },
+    "monthly_returns": {
+      "1745971200": 161.16,
+      "1748649600": 40.26,
+      "1751241600": -16.03,
+      "1753920000": -17.31,
+      "1756598400": -14.3,
+      "1759190400": 9.24
+    },
+    "quarterly_returns": {
+      "1751241600": 207.59,
+      "1759190400": -22.59
+    },
+    "annual_return_pct": 715.38
+  },
+  "risks": {
+    "annual_return_pct": 715.38,
+    "max_drawdown_pct": -58.02,
+    "max_drawdown_start": 1748390400,
+    "max_drawdown_end": 1756771200,
+    "daily_volatility_pct": 8.47,
+    "annual_volatility_pct": 162.34,
+    "sharpe_ratio": 2.028,
+    "sortino_ratio": 4.991,
+    "calmar_ratio": 12.331,
+    "beta": 1.642,
+    "alpha": 1.727,
+    "information_ratio": 0.0,
+    "treynor_ratio": 4.344,
+    "omega_ratio": 25.831
+  },
+  "info": {
+    "symbol": "VIRTUALUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1744416000,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 0.0,
+    "yearly_returns": {
+      "1767139200": 0.0
+    },
+    "monthly_returns": {
+      "1743379200": -8.71,
+      "1745971200": -6.99,
+      "1748649600": 15.84,
+      "1751241600": -10.42,
+      "1753920000": 11.57,
+      "1756598400": -3.12,
+      "1759190400": 5.01
+    },
+    "quarterly_returns": {
+      "1743379200": -8.71,
+      "1751241600": -3.49,
+      "1759190400": 13.5
+    },
+    "annual_return_pct": 0.0
+  },
+  "risks": {
+    "annual_return_pct": 0.0,
+    "max_drawdown_pct": -45.46,
+    "max_drawdown_start": 1748390400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.23,
+    "annual_volatility_pct": 100.22,
+    "sharpe_ratio": 0.476,
+    "sortino_ratio": 0.818,
+    "calmar_ratio": 0.0,
+    "beta": 1.48,
+    "alpha": -0.726,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.014,
+    "omega_ratio": 19.77
+  },
+  "info": {
+    "symbol": "JUPUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

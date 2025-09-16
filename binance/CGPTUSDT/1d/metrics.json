@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -4.18,
+    "yearly_returns": {
+      "1767139200": -4.18
+    },
+    "monthly_returns": {
+      "1743379200": -12.65,
+      "1745971200": 32.36,
+      "1748649600": -2.74,
+      "1751241600": -11.71,
+      "1753920000": -1.13,
+      "1756598400": -14.45,
+      "1759190400": 14.09
+    },
+    "quarterly_returns": {
+      "1743379200": -12.65,
+      "1751241600": 13.67,
+      "1759190400": -3.49
+    },
+    "annual_return_pct": -8.63
+  },
+  "risks": {
+    "annual_return_pct": -8.63,
+    "max_drawdown_pct": -49.09,
+    "max_drawdown_start": 1747958400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.82,
+    "annual_volatility_pct": 111.59,
+    "sharpe_ratio": 0.451,
+    "sortino_ratio": 0.789,
+    "calmar_ratio": -0.176,
+    "beta": 16.277,
+    "alpha": -8.306,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.007,
+    "omega_ratio": 20.644
+  },
+  "info": {
+    "symbol": "CGPTUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

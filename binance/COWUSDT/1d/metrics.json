@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 11.96,
+    "yearly_returns": {
+      "1767139200": 11.96
+    },
+    "monthly_returns": {
+      "1743379200": -10.23,
+      "1745971200": 7.43,
+      "1748649600": 26.87,
+      "1751241600": -21.15,
+      "1753920000": 32.96,
+      "1756598400": -12.25,
+      "1759190400": -0.52
+    },
+    "quarterly_returns": {
+      "1743379200": -10.23,
+      "1751241600": 7.46,
+      "1759190400": 16.06
+    },
+    "annual_return_pct": 26.94
+  },
+  "risks": {
+    "annual_return_pct": 26.94,
+    "max_drawdown_pct": -43.73,
+    "max_drawdown_start": 1747872000,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 6.15,
+    "annual_volatility_pct": 117.91,
+    "sharpe_ratio": 0.765,
+    "sortino_ratio": 1.414,
+    "calmar_ratio": 0.616,
+    "beta": 7.815,
+    "alpha": -6.796,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.032,
+    "omega_ratio": 23.139
+  },
+  "info": {
+    "symbol": "COWUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

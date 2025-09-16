@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -38.82,
+    "yearly_returns": {
+      "1767139200": -38.82
+    },
+    "monthly_returns": {
+      "1743379200": -7.69,
+      "1745971200": -4.26,
+      "1748649600": -16.9,
+      "1751241600": -8.04,
+      "1753920000": 5.03,
+      "1756598400": -13.11,
+      "1759190400": -0.73
+    },
+    "quarterly_returns": {
+      "1743379200": -7.69,
+      "1751241600": -26.84,
+      "1759190400": -9.4
+    },
+    "annual_return_pct": -64.56
+  },
+  "risks": {
+    "annual_return_pct": -64.56,
+    "max_drawdown_pct": -49.14,
+    "max_drawdown_start": 1742947200,
+    "max_drawdown_end": 1756166400,
+    "daily_volatility_pct": 4.78,
+    "annual_volatility_pct": 91.62,
+    "sharpe_ratio": -0.705,
+    "sortino_ratio": -1.125,
+    "calmar_ratio": -1.314,
+    "beta": -3.381,
+    "alpha": -2.85,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.197,
+    "omega_ratio": 17.619
+  },
+  "info": {
+    "symbol": "MEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -18.34,
+    "yearly_returns": {
+      "1767139200": -18.34
+    },
+    "monthly_returns": {
+      "1743379200": -18.05,
+      "1745971200": 0.36,
+      "1748649600": -5.5,
+      "1751241600": -0.84,
+      "1753920000": 13.21,
+      "1756598400": -7.58,
+      "1759190400": 1.26
+    },
+    "quarterly_returns": {
+      "1743379200": -18.05,
+      "1751241600": -5.96,
+      "1759190400": 5.95
+    },
+    "annual_return_pct": -34.81
+  },
+  "risks": {
+    "annual_return_pct": -34.81,
+    "max_drawdown_pct": -40.35,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 4.56,
+    "annual_volatility_pct": 87.36,
+    "sharpe_ratio": -0.088,
+    "sortino_ratio": -0.163,
+    "calmar_ratio": -0.863,
+    "beta": 1,
+    "alpha": -0.292,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.368,
+    "omega_ratio": 19.22
+  },
+  "info": {
+    "symbol": "PIVXUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 34.9,
+    "yearly_returns": {
+      "1767139200": 34.9
+    },
+    "monthly_returns": {
+      "1743379200": -9.28,
+      "1745971200": 27.81,
+      "1748649600": 30.89,
+      "1751241600": -10.42,
+      "1753920000": 9.04,
+      "1756598400": -13.23,
+      "1759190400": 4.88
+    },
+    "quarterly_returns": {
+      "1743379200": -9.28,
+      "1751241600": 49.86,
+      "1759190400": -0.77
+    },
+    "annual_return_pct": 88.15
+  },
+  "risks": {
+    "annual_return_pct": 88.15,
+    "max_drawdown_pct": -42.77,
+    "max_drawdown_start": 1747958400,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 5.84,
+    "annual_volatility_pct": 112.01,
+    "sharpe_ratio": 1.082,
+    "sortino_ratio": 2.204,
+    "calmar_ratio": 2.061,
+    "beta": -6.566,
+    "alpha": 8.822,
+    "information_ratio": 0.0,
+    "treynor_ratio": -0.131,
+    "omega_ratio": 21.235
+  },
+  "info": {
+    "symbol": "PEPEUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

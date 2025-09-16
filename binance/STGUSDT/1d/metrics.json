@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -19.25,
+    "yearly_returns": {
+      "1767139200": -19.25
+    },
+    "monthly_returns": {
+      "1743379200": -5.72,
+      "1745971200": 7.02,
+      "1748649600": -16.92,
+      "1751241600": -11.12,
+      "1753920000": 4.95,
+      "1756598400": 1.94,
+      "1759190400": 1.31
+    },
+    "quarterly_returns": {
+      "1743379200": -5.72,
+      "1751241600": -20.97,
+      "1759190400": 8.38
+    },
+    "annual_return_pct": -36.33
+  },
+  "risks": {
+    "annual_return_pct": -36.33,
+    "max_drawdown_pct": -36.6,
+    "max_drawdown_start": 1742688000,
+    "max_drawdown_end": 1750636800,
+    "daily_volatility_pct": 3.23,
+    "annual_volatility_pct": 61.84,
+    "sharpe_ratio": -0.457,
+    "sortino_ratio": -0.665,
+    "calmar_ratio": -0.993,
+    "beta": -5.873,
+    "alpha": -2.043,
+    "information_ratio": -0.0,
+    "treynor_ratio": 0.065,
+    "omega_ratio": 17.881
+  },
+  "info": {
+    "symbol": "STGUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

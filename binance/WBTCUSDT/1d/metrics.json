@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": 32.72,
+    "yearly_returns": {
+      "1767139200": 32.72
+    },
+    "monthly_returns": {
+      "1743379200": -2.19,
+      "1745971200": 14.61,
+      "1748649600": 10.3,
+      "1751241600": 4.19,
+      "1753920000": 8.78,
+      "1756598400": -7.51,
+      "1759190400": 2.39
+    },
+    "quarterly_returns": {
+      "1743379200": -2.19,
+      "1751241600": 31.72,
+      "1759190400": 3.02
+    },
+    "annual_return_pct": 81.78
+  },
+  "risks": {
+    "annual_return_pct": 81.78,
+    "max_drawdown_pct": -12.69,
+    "max_drawdown_start": 1742860800,
+    "max_drawdown_end": 1744156800,
+    "daily_volatility_pct": 1.91,
+    "annual_volatility_pct": 36.58,
+    "sharpe_ratio": 1.77,
+    "sortino_ratio": 2.903,
+    "calmar_ratio": 6.445,
+    "beta": 1.873,
+    "alpha": -0.415,
+    "information_ratio": 0.0,
+    "treynor_ratio": 0.426,
+    "omega_ratio": 23.22
+  },
+  "info": {
+    "symbol": "WBTCUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}

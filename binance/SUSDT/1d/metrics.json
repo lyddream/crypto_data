@@ -1,0 +1,47 @@
+{
+  "returns": {
+    "total_return_pct": -39.97,
+    "yearly_returns": {
+      "1767139200": -39.97
+    },
+    "monthly_returns": {
+      "1743379200": -3.38,
+      "1745971200": 3.7,
+      "1748649600": -23.8,
+      "1751241600": -16.21,
+      "1753920000": -2.96,
+      "1756598400": -0.5,
+      "1759190400": -2.82
+    },
+    "quarterly_returns": {
+      "1743379200": -3.38,
+      "1751241600": -33.79,
+      "1759190400": -6.17
+    },
+    "annual_return_pct": -65.96
+  },
+  "risks": {
+    "annual_return_pct": -65.96,
+    "max_drawdown_pct": -57.41,
+    "max_drawdown_start": 1746921600,
+    "max_drawdown_end": 1750550400,
+    "daily_volatility_pct": 5.43,
+    "annual_volatility_pct": 104.04,
+    "sharpe_ratio": -0.551,
+    "sortino_ratio": -0.926,
+    "calmar_ratio": -1.149,
+    "beta": 1,
+    "alpha": -0.106,
+    "information_ratio": -0.0,
+    "treynor_ratio": -0.68,
+    "omega_ratio": 19.251
+  },
+  "info": {
+    "symbol": "SUSDT",
+    "interval": "1d",
+    "date_range": {
+      "start": 1742515200,
+      "end": 1757462400
+    }
+  }
+}
